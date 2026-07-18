@@ -1,0 +1,224 @@
+:root {
+    --bg-color: #121212;
+    --sidebar-color: #1e1e1e;
+    --accent-color: #ffffff;
+    --text-gray: #b0b0b0;
+    --hover-color: #333;
+    --accent-blue: #007bff;
+}
+
+/* --- اصلاح اصلی در Body --- */
+body {
+    font-family: 'Tahoma', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--accent-color);
+    margin: 0;
+    display: flex;   
+    min-height: 100vh; /* تغییر از height به min-height برای اسکرول */
+    overflow-x: hidden; /* جلوگیری از اسکرول افقی */
+    background-color: rgb(50, 50, 50); /* کمی اصلاح رنگ پس‌زمینه */
+}
+
+/* --- سایدبار --- */
+#sidebar {
+    width: 200px;
+    min-width: 200px; /* جلوگیری از کوچک شدن ناخواسته */
+    background-color: var(--sidebar-color);
+    border-left: 1px solid #333;
+    transition: width 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+#sidebar.closed {
+    width: 60px;
+    min-width: 60px;
+}
+
+#sidebar.closed .nav-text,
+#sidebar.closed h2 {
+    display: none;
+}
+
+.sidebar-header {
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px; /* کمی بزرگتر برای خوانایی */
+}
+
+#toggleBtn {
+    cursor: pointer;
+    background: none;
+    border: 1px solid #444;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.nav-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 14px;
+}
+
+.nav-item {
+    cursor: pointer;
+    padding: 12px 15px;
+    border-bottom: 1px solid #2a2a2a;
+    display: flex;
+    align-items: center;
+    transition: 0.2s;
+}
+
+.nav-item:hover {
+    background-color: var(--hover-color);
+}
+
+.nav-icon {
+    margin-left: 15px;
+    font-size: 1.2rem;
+}
+
+/* --- محتوای اصلی --- */
+#main-content {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+    transition: all 0.3s ease;
+    box-shadow: rgba(0, 0, 0, 0.23) 0px 3px 6px;
+}
+
+.accordion-item {
+    background-color: #1e1e1e;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #333;
+    font-size: 17px; /* کمی کوچک‌تر برای تعادل */
+    transition: 0.3s ease-out;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.accordion-item:hover {
+    border: 1px solid #afadad;
+    box-shadow: rgba(0, 0, 0, 0.23) 0px 3px 6px;
+}
+
+.accordion-header {
+    padding: 18px 20px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #252525;
+    user-select: none;
+    transition: 0.3s ease-out;
+}
+
+.accordion-header:hover {
+    background-color: #2a2a2a;
+}
+
+.accordion-header .icon {
+    transition: transform 0.5s ease;
+}
+
+.accordion-item.active .accordion-content {
+    display: block;
+    background-color: rgb(8, 8, 8);
+    color: white;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+.accordion-item.active .icon {
+    transform: rotate(45deg);
+}
+
+.accordion-item.active .accordion-header {
+    border-bottom: 1px solid #444;
+    color: rgb(241, 5, 5);
+    background-color: rgb(173, 171, 171);
+}
+
+.accordion-content {
+    display: none;
+    padding: 20px;
+    background-color: #181818;
+    line-height: 1.6;
+    color: var(--text-gray);
+}
+
+/* ============================================================
+   جادوی موبایل: MEDIA QUERIES
+   ============================================================ */
+
+/* وقتی عرض صفحه کمتر از 768 پیکسل شد (تبلت و موبایل) */
+@media (max-width: 768px) {
+    body {
+        flex-direction: column; /* سایدبار می‌رود بالا، محتوا می‌آید پایین */
+    }
+
+    #sidebar {
+        width: 100% !important; /* سایدبار تمام عرض شود */
+        min-width: 100%;
+        height: auto; /* ارتفاع سایدبار بر اساس محتوا */
+        border-left: none;
+        border-bottom: 1px solid #333;
+    }
+
+    #sidebar.closed {
+        width: 100% !important;
+    }
+
+    /* در موبایل سایدبار را به صورت افقی یا منوی جمع شونده در نظر می‌گیریم */
+    .nav-list {
+        display: flex; /* آیتم‌ها کنار هم قرار بگیرند */
+        overflow-x: auto; /* اگر زیاد بودند، اسکرول افقی بخورند */
+    }
+
+    .nav-item {
+        padding: 10px;
+        border-bottom: none;
+        border-right: 1px solid #333;
+        white-space: nowrap; /* جلوگیری از شکستن متن در منو */
+    }
+
+    #main-content {
+        padding: 15px;
+        width: 100%;
+        box-sizing: border-box; /* جلوگیری از بیرون زدن پدینگ */
+    }
+
+    /* کوچک کردن فونت‌ها در موبایل */
+    .accordion-item {
+        font-size: 15px; 
+    }
+
+    .accordion-header {
+        padding: 15px;
+        font-size: 16px;
+    }
+
+    .accordion-content {
+        font-size: 14px;
+        padding: 15px;
+    }
+}
+
+/* تنظیمات مخصوص گوشی‌های خیلی کوچک */
+@media (max-width: 480px) {
+    .sidebar-header h2 {
+        display: none; /* مخفی کردن عنوان اصلی برای ذخیره فضا */
+    }
+    
+    .nav-icon {
+        margin-left: 0;
+        margin-right: 5px;
+    }
+}

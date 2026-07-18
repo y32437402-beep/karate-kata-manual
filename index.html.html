@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>kata</title>
+</head>
+<link rel="stylesheet" href="kata.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<body>
+
+    <!-- سایدبار -->
+    <nav id="sidebar">
+        <div class="sidebar-header">
+            <h2>موضوعات</h2>
+            <button id="toggleBtn" onclick="toggleSidebar()">☰</button>
+        </div>
+        <ul class="nav-list">
+            <li class="nav-item" onclick="navigateToSection('gravity')">
+                <span class="nav-icon">🎯</span>
+                <span class="nav-text">مرکز ثقل</span>
+            </li>
+            <li class="nav-item" onclick="navigateToSection('muscle')">
+                <span class="nav-icon">💪</span>
+                <span class="nav-text">عضلات</span>
+            </li>
+            <li class="nav-item" onclick="navigateToSection('nutrition')">
+                <span class="nav-icon">🍎</span>
+                <span class="nav-text">تغذیه</span>
+            </li>
+            <li class="nav-item" onclick="navigateToSection('sleep')">
+                <span class="nav-icon" style="font-size: 15px;">sleep</span>
+                <span class="nav-text">خواب</span>
+            </li>
+
+            <li class="nav-item" onclick="navigateToSection('minde')">
+                <span class="nav-icon" style="font-size: 15px;">minde</span>
+                <span class="nav-text">تمرین ذهنی</span>
+            </li>
+
+            <li class="nav-item" onclick="navigateToSection('fb')">
+                <span class="nav-icon" style="font-size: 15px;">fb</span>
+                <span class="nav-text">فیزیولوژی و بیومکانیک </span>
+            </li>
+
+            <li class="nav-item" onclick="navigateToSection('important')">
+                <span class="nav-icon" style="font-size: 15px;">factor</span>
+                <span class="nav-text"> فاکتورهای مهم </span>
+            </li>
+
+            <li class="nav-item" onclick="navigateToSection('Impact')">
+                <span class="nav-icon" style="font-size: 15px;">Impact</span>
+                <span class="nav-text">بازیگر تاتامی</span>
+            </li>
+
+            <li class="nav-item" onclick="navigateToSection('kesh')">
+                <span class="nav-icon" style="font-size: 15px;">kv</span>
+                <span class="nav-text"> تمرین کش و وزنه</span>
+            </li>
+
+            <li class="nav-item" onclick="navigateToSection('Homemade Electrolyte Drink')">
+                <span class="nav-icon" style="font-size: 15px;">HED</span>
+                <span class="nav-text">ساخت سرم ایزوتونیک»</span>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- محتوای اصلی (آکاردئون‌ها) -->
+    <main id="main-content">
+
+        <!-- بخش اول ثقل -->
+        <div id="gravity" class="accordion-item">
+            <div class="accordion-header" onclick="toggleAccordion(this)">
+                <span>مرکز ثقل (Center of Gravity)</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="accordion-content">
+                <p style="display: block;">
+                    در کاتا، مرکز ثقل معمولاً در ناحیه «هارا» یا «تاندن» (کمی پایین‌تر از ناف) قرار داره وفرض کنین یه خط
+                    ساف از بالا از روی سر شما قرار میگیره ، و یه خط هم از بقل بدن از شمارد میشه ، جایی ک این دو خط
+                    همدیگر رو قطع میکنن مرکز ثقل میگن. رعایت و کنترلش
+                    <br>
+                    این نتایج رو داره:<br>
+                    <br>
+                    1.برای انتقال انرژی بیشتر و <br>
+                    <br>
+                    2.حرفه ای تر شدن حرکات <br>
+                    <br>
+                    3.استایل زیباتر و دلنشین تر <br>
+                    <br>
+                    4.تمرکز بهتر و بیشتر روی اندام های بدن <br>
+                    <br>
+                    5.تغییر جهت آنی (Reaction Time): تسلط بر مرکز ثقل باعث می‌شه تغییر جهت‌های ناگهانی در کاتا بسیار
+                    سریع‌تر و بدون «اُفت» ارتفاع انجام بشه. <br>
+                    <br>
+                    6.ثبات دینامیک: وقتی مرکز ثقل پایین و پایدار باشه، در جابه‌جایی‌های سریع (مثل Shuto-uke)، بدن در
+                    میانه حرکت «لق نمی‌زنه» و تعادل در لحظه استاپ (Kime) کامل حفظ می‌شه.
+                    <br>
+                    <br>
+                    7.اتصالِ زمین به تکنیک: وقتی مرکز ثقلت در بهترین وضعیت باشه، نیروی عکس‌العمل زمین (Ground Reaction
+                    Force) که از پاها میاد، بدون هدررفت به دست‌ها منتقل می‌شه.
+
+                </p>
+            </div>
+        </div>
+
+        <!-- بخش دوم انقباض -->
+        <div id="muscle" class="accordion-item">
+            <div class="accordion-header" onclick="toggleAccordion(this)">
+                <span>انقباض عضلات در موقع کاتا </span>
+                <span class="icon">+</span>
+            </div>
+            <div class="accordion-content">
+                <p>
+                <p>انقباض های بی جا یعنی درگیر کردن یسری از عضلات بدن و فشار اوردن اشتباه موقع تکنیک زدن</p>
+                در علم ورزش به این می‌گویند «اقتصاد حرکت»زمانی ک انقباض بی جا نداشته باشیم چه فوایدی به همراه دارد<br>
+                <br>
+                <b>1: </b>افزایش دامنه حرکتی (ROM): انقباضات اضافه باعث می‌شه عضلات مخالف (Antagonist) در برابر حرکت
+                مقاومت کنن. رهایی یعنی دامنه حرکت سریع‌تر و نرم‌تر. <br>
+                <br>
+                <b>2: </b>کاهش خستگی در کاتاهای طولانی: اگه کل بدن منقبض باشه، تو کاتاهای سنگین مثل اونسو یا گون‌کاکو،
+                تا ثانیه ۳۰ انرژی‌ت تموم می‌شه.د <br>
+                <br>
+                <b>3: </b>شفافیت در کیمه: قانون «شل بودن برای سرعت، سفت شدن برای ضربه». اگر همیشه منقبض باشی، کیمه‌ت
+                «شفاف» نیست (تفاوت بین شل و سفت دیده نمی‌شه). <br>
+
+
+                </p>
+            </div>
+        </div>
+
+        <!-- بخش سوم ورزشی -->
+        <div id="nutrition" class="accordion-item">
+            <div class="accordion-header" onclick="toggleAccordion(this)">
+                <span>تغذیه ورزشی</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="accordion-content">
+                <p>
+                    <b>در کاتا، انرژی شما از سیستم «فسفاژن» و «گلیکولیتیک» تأمین می‌شود. یعنی نیاز به انرژی‌های سریع و
+                        در عین حال حفظ بافت عضلانی دارید.</b>
+                    <br>
+                    <br>
+                    کربوهیدرات‌های هوشمند: برای تمرینات کاتا، کربوهیدرات‌های پیچیده (جو دوسر، برنج قهوه‌ای، سیب‌زمینی)
+                    را ۳ ساعت قبل از تمرین مصرف کنید تا در طول تمرین دچار افت قند نشوید
+                    <br>
+                    <br>
+                    پروتئین، کلیدِ کیمه (Kime): مصرف پروتئین (مرغ، ماهی، تخم‌مرغ) بلافاصله بعد از تمرین برای ترمیم
+                    فیبرهای عضلانی که در اثر ضربات و استاپ‌های ناگهانی (Kime) دچار پارگی‌های میکروسکوپی شده‌اند، حیاتی
+                    است.
+                    <br>
+                    <br>
+                    الکترولیت‌ها: چون در کاتا زیاد عرق می‌کنید، از دست دادن سدیم و پتاسیم باعث گرفتگی عضلات می‌شود.
+                    استفاده از «سرم ایزوتونیک خانگی» که در منوی سایتت گذاشتی، بهترین جایگزین برای نوشیدنی‌های ورزشی پر
+                    از شکر است.
+                </p>
+            </div>
+        </div>
+
+        <!-- بخش چهارم خواب -->
+        <div id="sleep" class="accordion-item">
+            <div class="accordion-header" onclick="toggleAccordion(this)">
+                <span>خواب</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="accordion-content">
+                <p>
+                    <b>برای یک رزمی‌کار، خواب فقط «استراحت کردن» نیست؛ بلکه زمانِ آپدیتِ سیستم عصبی (CNS) است. کاتا نیاز
+                        به هماهنگی عصب و عضله دارد.</b>
+                    <br>
+                    <br>
+                    قانون طلایی “تاریکی مطلق”: تولید هورمون «ملاتونین» که مسئول ترمیم عضلات و بازسازی ذهنی است، فقط در
+                    تاریکی مطلق انجام می‌شود. حتی نور چراغ خواب یا گوشی موبایل، کیفیت خواب عمیق (Deep Sleep) شما را تا
+                    ۴۰٪ کاهش می‌دهد.
+                    <br>
+                    <br>
+                    دمای اتاق (خنک): بهترین دما برای خواب ورزشکاران بین ۱۸ تا ۲۲ درجه سانتی‌گراد است. دمای بالا باعث
+                    می‌شود ضربان قلب در خواب پایین نیاید و بدن نتواند ریکاوری شود.
+                    <br>
+                    <br>
+                    توقف تمرین ذهنی: سعی کنید یک ساعت قبل خواب، اجرای کاتا در ذهن (Visualisation) را متوقف کنید. فعالیت
+                    ذهنی شدید درست قبل از خواب، سطح «کورتیزول» را بالا نگه می‌دارد و مانع ورود به مرحله خواب عمیق
+                    می‌شود.
+                    ثبات ساعت: بدن یک ساعت بیولوژیک دارد. اگر هر روز حتی در روزهای تعطیل، در ساعت مشخصی بیدار شوید،
+                    کیفیت ریکاوریِ بدن شما به شدت بالا می‌رود.
+                </p>
+                <p>خواب برای رزمی‌کار یعنی تثبیت الگوهای حرکتی در مغز.
+                    <p style="color: red; border: solid gray; border-radius: 15px;text-align: center;">خلاصه</p>
+                <ul>
+                    <li><strong>تاریکی مطلق:</strong> تولید ملاتونین برای ریکاوری عضلانی.</li>
+                    <li><strong>دمای خنک:</strong> کاهش دمای هسته بدن برای خواب عمیق.</li>
+                    <li><strong>پرهیز از نور آبی:</strong> حداقل ۴۵ دقیقه قبل خواب گوشی را کنار بگذارید تا سیستم عصبی
+                        آرام شود.</li>
+                </ul>
+                </p>
+            </div>
+        </div>
+
+        <!-- بخش پنجم تمرین ذهنی -->
+        <div id="minde" class="accordion-item">
+            <div class="accordion-header" onclick="toggleAccordion(this)">
+                <span>تمرین ذهنی</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="accordion-content">
+                <p>
+                    در دنیای حرفه‌ای کاراته، به این بخش Mental Imagery یا Visualization می‌گویند. قهرمانان جهان فقط با
+                    بدنشان تمرین نمی‌کنند؛ آن‌ها صدها بار کاتا را در ذهن خود با جزئیاتِ کاملِ نور، صدا، و فشار داوران
+                    «زندگی» می‌کنند. <br>
+                    <br>
+                    1.تصویرسازی (Visualization): اجرای کاتا در ذهن با دقتِ میلی‌متری. ذهنِ انسان تفاوت بین یک «تصویرسازی
+                    قوی» و «واقعیت» رو به سختی تشخیص میده، بنابراین مسیرهای عصبی (Neural Pathways) حتی با تمرین ذهنی
+                    تقویت می‌شن <br>
+                    <br>
+                    2.مدیریت خشم و آرامش (Self-Regulation): تمرین ذهنی برای اینکه در زمان اجرای کاتا، ضربان قلب بالا نره
+                    و کاتا از «کنترل» خارج نشه. <br>
+                    <br>
+                    3.تجزیه و تحلیل استراتژیک (Simulation): فرض کردن خود در جایگاه قهرمان جهان؛ اگر در فلان مسابقه بودی،
+                    در برابر استرس‌های محیطی چطور کاتا می‌زدی؟ <br>
+                    <br>
+                    4.تایمینگ ذهنی: تمرین ذهنی برای اینکه «مکث‌ها» (Pause) و «شتاب‌ها» (Acceleration) در کاتا دقیقاً در
+                    ثانیه درست اتفاق بیفتند. <br>
+
+                </p>
+            </div>
+        </div>
+
+        <!-- بیولوژِی -->
+        <div id="fb" class="accordion-item">
+            <div class="accordion-header" onclick="toggleAccordion(this)">
+                <span> فیزیولوژی, بیومکانیک</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="accordion-content">
+                <p>
+                    <b>فیزیولوژی:</b>
+                    فیزیولوژی (Physiology): «علمِ چگونگی کارکرد بدن». در کاراته یعنی بدونی چطور سیستم انرژی‌ت (هوازی یا
+                    بی‌هوازی) کار می‌کنه، ضربان قلبت رو چطور کنترل کنی و چطور عضلات رو برای انفجار آنی آماده کنی.
+
+                </p>
+                <br>
+                <p>
+                    <b>بیومکانیک:</b>
+                    بیومکانیک (Biomechanics): «علمِ فیزیکِ بدن». یعنی تحلیل اهرم‌ها، گشتاور، زاویه مفاصل و نیروها.
+                    کاتارویی که بیومکانیک می‌دونه، می‌فهمه چرا باید پا رو با اون زاویه خاص بذاره تا بیشترین قدرت رو
+                    تولید کنه.
+                </p>
+
+            </div>
+        </div>
+
+        <!-- بخش ششم فاکتور های مهم -->
+        <div id="important" class="accordion-item">
+            <div class="accordion-header" onclick="toggleAccordion(this)">
+                <span>فاکتور های مهم </span>
+                <span class="icon">+</span>
+            </div>
+            <div class="accordion-content">
+                <p>
+                    <b>تغذیه ورزشی:</b>
+                    متناسب با نیازهای کاتارو (استقامت در برابر قدرت).
+                </p>
+                <p>
+                    <b>ریکاوری :</b>
+                    علم بازسازی عضلات بعد از تمرینات سنگین.
+                </p>
+                <p>
+                    <b>روان‌شناسی عملکرد :</b>
+                    مدیریت استرس در مسابقات بزرگ و رسیدن به وضعیت “Flow”.
+                </p>
+                <p>
+                    <b>هماهنگی بین عصب و عضله :</b>
+                    (Neuromuscular Control): برای رسیدن به بالاترین سطح کنترل روی بدن.
+                </p>
+
+
+            </div>
+        </div>
+
+        <!-- بخش هفتم بازیگر تاتامی -->
+        <div id="Impact" class="accordion-item">
+            <div class="accordion-header" onclick="toggleAccordion(this)">
+                <span>بازیگر تاتامی</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="accordion-content">
+                <p>
+                    <b>منطوراز بازیگر تاتامی </b>
+                    در کاراته، داورها انسان هستند و تحت تأثیر «خطاهای شناختی» قرار می‌گیرند.یعنی باید «تأثیرگذاری بصری»
+                    (Visual Impact) ایجاد کنی.
+                    <br>
+                    مثلا:
+                    داور وسط:<b> بیشتر روی «مفهوم کاتا»</b> (Bunkai) و «ثبات» تمرکز دارد. او می‌خواهد ببیند آیا تو
+                    می‌دانی این تکنیک کجاست و چه کاربردی دارد؟
+                    <br>
+                    داورهای کنار: معمولاً روی «دقت تکنیک» (Kime) و «چابکی» (Speed) تمرکز دارند.
+
+                    <br>
+                    <br>
+                    استراتژی: بازیگری یعنی بدانی چه زمانی «توقف» (Pause) کنی تا داور ببیند بدنت در اوج کیمه است، و چه
+                    زمانی «جریان» (Flow) داشته باشی. تو باید کاتا را مثل یک نمایش برای آن‌ها اجرا کنی؛ یعنی با اغراق در
+                    سرعت و توقف‌های به‌موقع (تنش و استراحت عضلانی)، اجازه ندهی چشم‌های داور لحظه‌ای از تو غافل شود.
+
+                </p>
+                <p>باید بدانیم هر داور که روبه رویه ما قرار دارند چی میخان؟ و مانند یه بازیگر نقش رو ایفا کنیم</p>
+            </div>
+        </div>
+
+
+        <!-- بخش هشتم کش و وزنه -->
+        <div id="kesh" class="accordion-item">
+            <div class="accordion-header" onclick="toggleAccordion(this)">
+                <span>کش و وزنه </span>
+                <span class="icon">+</span>
+            </div>
+            <div class="accordion-content">
+                <p>
+                    <b>تمرین با کش (Resistance Bands):</b>
+                    <br>
+                    تأثیر: باعث افزایش «تولید نیرو در کوتاه‌ترین زمان» می‌شود. وقتی کش مقاومت ایجاد می‌کند، سیستم عصبی
+                    تو مجبور می‌شود فیبرهای عضلانی بیشتری را همزمان فعال کند (تکرار عصبی).
+                    <br>
+                    <br>
+                    روش: کش را از پشت به جایی ببند و تکنیک‌های کاتا (مثل ضربات دست) را انجام بده. نکته کلیدی: بعد از چند
+                    ست تمرین با کش، بلافاصله کش را باز کن و همان تکنیک را «بدون کش» بزن. این کار باعث می‌شود مغزت احساس
+                    کند بدنت «سبک» شده و سرعتِ پرتاب دستت به شدت بالا برود (به این می‌گویند اثر پس‌زمینه یا
+                    Post-Activation Potentiation).
+                    <br>
+                    <br>
+                </p>
+                <p>
+                    <b>تمرین با وزنه (دست‌بند/پا‌بند شنی):</b>
+                    <br>
+                    تأثیر: روی «استقامت در سرعت» و «تقویت مفاصل» کار می‌کند.
+                    <br>
+                    <br>نکته حیاتی: مراقب باش! اگر وزنه سنگین باشد یا تکنیک را «کند» بزنی، کیفیت کیمه را نابود می‌کنی.
+                    کاتا هنرِ سرعت است، نه وزنه‌برداری. از وزنه‌های سبک (مثلاً ۵۰۰ گرم تا ۱ کیلوگرم) استفاده کن تا فرم
+                    تکنیک خراب نشود. هدف «افزایش وزن» نیست، هدف «آموزش مغز برای کنترل سرعت با وزنه اضافی» است.
+                </p>
+            </div>
+        </div>
+
+        <!-- بخش نهم سرم -->
+        <div id="Homemade Electrolyte Drink" class="accordion-item">
+            <div class="accordion-header" onclick="toggleAccordion(this)">
+                <span> سرم(ایزوتونیک»)</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="accordion-content">
+                <p>
+                    <b>آنچه در باشگاه درست می‌کنید، یک «نوشیدنی ورزشی ایزوتونیک» (Homemade Electrolyte Drink) است.</b>
+                    <br>
+                    نمک (سدیم): مهم‌ترین الکترولیت برای هدایت پیام‌های عصبی به عضلات (جلوگیری از گرفتگی عضلات).
+                    <br>
+                    آب‌لیمو: منبع پتاسیم و ویتامین C، که به جذب بهتر آب و کاهش خستگی کمک می‌کند.
+                    <br>
+                    عسل/شکر: کربوهیدرات ساده برای سوخت‌رسانی فوری به مغز و عضلات که در کاتا بسیار حیاتی است (چون کاتا
+                    شدیداً وابسته به قند خون است).
+                    <br>
+                    <br>
+                    <b> دستور ساخت سرم برای یک لیتر آب</b>
+
+                <p>
+                    1.آب: ۱ لیتر (دمای محیط، نه سرد).
+                    <br>
+                    2.نمک: نصف قاشق چای‌خوری (نمک دریا بهتر است).
+                    <br>
+                    3.عسل: ۱ تا ۲ قاشق غذاخوری (عسل برای انرژی پایدارتر از شکر سفید است).
+                    <br>
+                    4.آب‌لیمو: آبِ یک لیموی تازه (حداقل ۲-۳ قاشق غذاخوری).
+                    <br>
+                    <br>
+                    <b> نکته: کمی زعفران دم‌کرده هم اگر اضافه کنی، تأثیر ضدافسردگی و افزایش تمرکز دارد که برای اجرای
+                        کاتا بی‌نظیر است. </b>
+                </p>
+
+                </p>
+            </div>
+        </div>
+
+
+
+    </main>
+    <p>yasin<br>
+        chambari
+    </p>
+
+    <script src="kata.js"></script>
+</body>
+
+</html>
