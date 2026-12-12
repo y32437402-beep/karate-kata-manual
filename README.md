@@ -1,40 +1,49 @@
 # Karate Kata Manual — Interactive Learning Notes
 
-A Persian, right-to-left educational webpage that organizes learning notes about karate kata and related training concepts.
+A Persian, right-to-left learning page that organizes notes about kata and related training concepts.
 
-## Project motivation
-The project provides a structured place to collect and revisit notes about topics relevant to kata practice, such as balance, muscle coordination, nutrition, sleep, mental practice, and biomechanics.
+![Karate Kata Manual project illustration](docs/screenshots/project-illustration.svg)
 
-## Need addressed
-Learning notes can become difficult to navigate when kept as one long unstructured document. This page groups topics into sections and provides navigation so readers can jump to a subject.
+## English
 
-## Main features
-- Persian and right-to-left page layout
-- Sidebar navigation with topic labels
-- Expandable and collapsible accordion sections
+**Main features**
+- Persian, right-to-left layout
+- Sidebar navigation between topics
+- Expandable and collapsible sections
 - Direct navigation to selected topics
-- Topic groups covering physical and mental training concepts
+- Organized notes on balance, coordination, nutrition, sleep, mental practice, and biomechanics
 
-This page is an educational note collection, not a substitute for instruction from a qualified coach or health professional.
+**Implementation**  
+HTML sections organize the content. JavaScript connects sidebar navigation to relevant sections and toggles accordion content. CSS controls the layout and RTL presentation.
 
-## How it works
-The page is structured with HTML sections. Sidebar items call JavaScript navigation functions to move to a selected section. Accordion headers toggle the visibility of their associated content. CSS controls layout, spacing, and presentation.
+This is an educational note collection, not a substitute for guidance from a qualified instructor or health professional.
 
-## Development challenges
-- Organizing a long page into readable subject areas
-- Connecting sidebar items to the correct content sections
-- Managing expandable sections with DOM events
-- Supporting a right-to-left Persian interface
+**Tech stack:** HTML · CSS · Vanilla JavaScript · DOM API
 
-## Technology stack
-HTML, CSS, vanilla JavaScript, and the DOM API.
+**Run locally:** Open `index.html` in a modern browser. Keep `kata.css` and `kata.js` alongside the HTML file as referenced.
 
-## Skills demonstrated
-Semantic page structure, RTL layout, DOM event handling, simple navigation, and interactive content presentation.
+[GitHub repository](https://github.com/y32437402-beep/karate-kata-manual)
 
-## Run locally
-Open index.html in a modern browser. Keep kata.css and kata.js alongside the HTML file as referenced.
+---
 
-## Links
-- GitHub: https://github.com/y32437402-beep/karate-kata-manual
-- Live demo: not confirmed.
+## فارسی
+
+**Karate Kata Manual** یک صفحهٔ آموزشی فارسی و راست‌چین برای دسته‌بندی یادداشت‌های مربوط به کاتا و مفاهیم مرتبط با تمرین است.
+
+**امکانات اصلی**
+- رابط فارسی و راست‌چین
+- منوی کناری برای جابه‌جایی بین موضوعات
+- بخش‌های بازشونده و بسته‌شونده
+- دسترسی مستقیم به موضوع انتخاب‌شده
+- یادداشت‌هایی دربارهٔ تعادل، هماهنگی، تغذیه، خواب، تمرین ذهنی و بیومکانیک
+
+**پیاده‌سازی**  
+محتوا با بخش‌های HTML سازمان‌دهی شده است. JavaScript منوی کناری را به بخش‌های مرتبط متصل می‌کند و باز و بسته‌شدن قسمت‌ها را مدیریت می‌کند. CSS نیز چیدمان و نمایش راست‌چین را کنترل می‌کند.
+
+این پروژه مجموعه‌ای از یادداشت‌های آموزشی است و جایگزین راهنمایی مربی واجد صلاحیت یا متخصص سلامت نیست.
+
+**فناوری‌ها:** HTML · CSS · JavaScript · DOM
+
+**اجرا:** فایل `index.html` را در مرورگر باز کنید و فایل‌های `kata.css` و `kata.js` را در کنار آن نگه دارید.
+
+[مشاهدهٔ مخزن در GitHub](https://github.com/y32437402-beep/karate-kata-manual)
